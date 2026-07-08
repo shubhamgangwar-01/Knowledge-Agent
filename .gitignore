@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+data/raw/*
+data/cleaned/*
+data/chunks/*
+data/extracted/*
+data/datasets/*
+data/logs/*
+data/pipeline.db
+!data/**/.gitkeep
+.DS_Store
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+
+# Frontend tooling / build artefacts (subfolder .gitignore handles the rest)
+frontend/CLAUDE.md
+frontend/AGENTS.md
+frontend/.next/
+frontend/node_modules/
